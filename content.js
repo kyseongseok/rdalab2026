@@ -24,6 +24,19 @@ window.SITE = {
 /* 2026 홍보물 — 공개일(releaseAt) 최신순으로 자동 정렬 */
 window.PROMOS = [
   {
+    id: "promo-invite",
+    hero: true, // 메인(폰 목업) 고정
+    kind: "video",
+    orient: "portrait",
+    tag: "INVITATION",
+    title: "2026 RDA혁신연구실 콘테스트, 꼭 오실 거죠?",
+    desc: "전문연구실에서 시작하는 농촌진흥청의 혁신, 함께 응원해 주세요. 12월 8일(화) 오후 1시 본청 대강당에서 전문연구실별 톡톡 튀는 아이디어와 경품 추첨 행운도 함께 얻어 가세요!",
+    src: "assets/video/promo-invite.mp4",
+    thumb: "assets/img/promo-invite-poster.webp",
+    duration: "0:37",
+    releaseAt: "2026-12-04T09:55:00+09:00"
+  },
+  {
     id: "nas-agmet",
     kind: "video",
     orient: "portrait",
@@ -159,7 +172,6 @@ window.PROMOS = [
   },
   {
     id: "teaser-01",
-    hero: true, // 메인(폰 목업) 고정
     kind: "video",
     orient: "portrait",
     tag: "TEASER 01",
