@@ -16,7 +16,7 @@ window.SITE = {
     place: "농촌진흥청 종합연찬관 대강당"
   },
   // 앞으로 더 올릴 티저 편수. 남은 편수만큼 COMING SOON 칸이 마지막 줄을 채운다. 영상을 하나 올릴 때마다 1씩 줄인다
-  teasersLeft: 1,
+  teasersLeft: 0,
   // 하트 저장소 (구글 Apps Script 웹앱 주소). 비워두면 이 브라우저에만 저장된다
   heartApi: "https://script.google.com/macros/s/AKfycbxuY0T6sF4zxMKGIt_rZ2vmS-qGdOpVIBZ6EDTnmpm37RrUuI5VQ5sGB6RgBbSvDFOU/exec"
 };
@@ -24,8 +24,20 @@ window.SITE = {
 /* 2026 홍보물 — 공개일(releaseAt) 최신순으로 자동 정렬 */
 window.PROMOS = [
   {
-    id: "promo-invite",
+    id: "recap",
     hero: true, // 메인(폰 목업) 고정
+    kind: "video",
+    orient: "portrait",
+    tag: "HIGHLIGHTS",
+    title: "2026 RDA혁신연구실 콘테스트 몰아보기",
+    desc: "12월 8일 종합연찬관 대강당, 9개 전문연구실과 함께한 2026 RDA혁신연구실 콘테스트 현장을 한 번에 몰아보세요.",
+    src: "assets/video/recap.mp4",
+    thumb: "assets/img/recap-poster.webp",
+    duration: "3:24",
+    releaseAt: "2026-12-10T17:00:00+09:00"
+  },
+  {
+    id: "promo-invite",
     kind: "video",
     orient: "portrait",
     tag: "INVITATION",
